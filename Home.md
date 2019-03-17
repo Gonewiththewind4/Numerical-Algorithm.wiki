@@ -4,8 +4,8 @@ Welcome to the Numerical-Algorithm wiki!
 
 # Numerical Approximation
 
-# NPDE
+# Numerical Partial Differential Equation
 
-# NSDE
+# Numerical Stochastic Differential Equation
 
- 
+# Monte Carlo 
