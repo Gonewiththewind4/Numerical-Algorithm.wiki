@@ -4,6 +4,7 @@ Welcome to the Numerical-Algorithm wiki!
 
 # Numerical Approximation
 * [Wiki Introduction](https://en.wikipedia.org/wiki/Numerical_analysis)
+* [Numerical Solution of Non linear Equation](https://github.com/Gonewiththewind4/Numerical-Algorithm/wiki/Numerical-Solution-of-Non-linear-Equation)
 
 # Numerical Ordinary Differential Equation
 * [Wiki Introduction](https://en.wikipedia.org/wiki/Numerical_methods_for_ordinary_differential_equations)
